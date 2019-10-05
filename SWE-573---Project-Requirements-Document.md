@@ -28,3 +28,9 @@ TBD
 |2.3| Users should be able to see top5 users on the homepage| Community Builder, Standart User, Public |
 
 ### 3. Community, Post and Comment Structure 
+| Req. No | Functional Requirement | Available For |
+|---------| ---------------------- | ------------- |
+|3.1| Community Builder should be able to create new communities with any form. | Community Builder |
+|3.2| Standart Users shall be able to post to any community| Standart User |
+|3.3| Community Builders and Standart Users shall be able to comment to any post | Community Builder, Standart User|
+|3.4| A form of any community shall be changed by only Community Builders | Community Builder |

@@ -1,5 +1,6 @@
 # SWE 573 / Project Requirements Document
 ## About Cloud Community Project
+The aim of the project is to build a web platform that allows to people to share their experiences, wishes, hobbies or campaigns and its related documents such as videos, musics or photos.
 ## Functional Requirements
 ### 1) Sign in & login process
 1. Users shall be able to sign up with their name, surname, e-mail adress, telephone number, age and their gender.

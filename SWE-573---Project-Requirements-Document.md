@@ -10,27 +10,23 @@ TBD
 ## Functional Requirements
 ***
 ### 1. Sign In & Login Process
-| Req. No | Functional Requirement | Available For |
-|---------| ---------------------- | ------------- |
-| 1.1 | Users shall be able to sign up with their name, surname, e-mail adress, username, telephone number, age and their gender. | Public |
-| 1.2 | Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on user's selection. | Public |
-| 1.3 | System shall allow people to login with either e-mail or username and their passwords.| Community Builder, Standart User|
-| 1.4 | System shall allow users to reset their password with registed e-mail in case of forgetting| Community Builder, Standart User|
-| 1.5 | Users shall be able to fill their profile with their hobbies, job, university, twitter or facebok account and profil picture | Community Builder, Standart User |
-| 1.6 | Authenticated user shall be able to sign out of the system.| Community Builder, Standart User |
+1. Unregistered users shall be able to sign up with their name, surname, e-mail address, username, telephone number, age and their gender.
+2. System shall be able to reject username & e-mail that are already in the system in order to prevent duplicate users
+3. Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on unregistered user's selection. 
+4. System shall allow registered users to login with either e-mail or username and their passwords.
+5. System shall allow registered users to reset their password with registered e-mail in case of forgetting.
+6. Registered Users shall be able to fill their profile with their hobbies, job, university, twitter or facebook account and profile picture.
+7. Authenticated user shall be able to sign out of the system
 
-### 2. Displaying Most Popular Posts, Communities & Ussers 
-
-| Req. No | Functional Requirement | Available For |
-|---------| ---------------------- | ------------- |
-|2.1| Users should be able to see top5 post on the homepage| Community Builder, Standart User, Public |
-|2.2| Users should be able to see top5 communities on the homepage| Community Builder, Standart User, Public |
-|2.3| Users should be able to see top5 users on the homepage| Community Builder, Standart User, Public |
+### 2. Displaying Most Popular Posts, Communities & Users
+1. Users should be able to see Top5 post on the homepage.
+2. Users should be able to see Top5 communities on the homepage.
+3. Users should be able to see Top5 users on the homepage.
 
 ### 3. Community, Post and Comment Structure 
-| Req. No | Functional Requirement | Available For |
-|---------| ---------------------- | ------------- |
-|3.1| Community Builder should be able to create new communities with any form. | Community Builder |
-|3.2| Standart Users shall be able to post to any community| Standart User |
-|3.3| Community Builders and Standart Users shall be able to comment to any post | Community Builder, Standart User|
-|3.4| A form of any community shall be changed by only Community Builders | Community Builder |
+1. Community Builder shall be able to create new communities with any form. 
+2. Community Builders shall be able to edit the form of any existing community.
+3. System shall allow Community Builders to add URL, picture, video, sound record,MS Office, text, date, location areas/labels while creating a new community or editing an existing one.
+4. Community Builders and Standard Users shall be able to post any community.
+5. Community Builders and Standard Users shall be able to comment any post.
+6. System shall allow Community Builders and Standard Users to add URL, picture, video, sound record,MS Office, text, date, location on their comments or posts.

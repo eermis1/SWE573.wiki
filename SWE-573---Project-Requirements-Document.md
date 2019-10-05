@@ -1,12 +1,16 @@
 # SWE 573 / Project Requirements Document
-## About Space Community Project
+## About CommunityC Project
 The aim of the project is to build a web platform that allows to people to share their experiences, wishes, hobbies or campaigns and its related documents such as videos, musics or photos.
 ## Functional Requirements
-### Sign in & login process
-1. Users shall be able to sign up with their name, surname, e-mail adress, telephone number, age and their gender.
-2. Users shall be able to enroll with their Facebook, Twitter and Google accounts.
-3. Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on user selection.
-4. System shall allow people to login with e-mail and their passwords.
-5. Users shall be able to login with their Facebook, Twitter and Google accounts. 
+### Sign In & Login Process
+***
+| Req. No | Functional Requirement | Available For |
+|---------| ---------------------- | ------------- |
+| 1.1 | Users shall be able to sign up with their name, surname, e-mail adress, username, telephone number, age and their gender. | Public |
+| 1.2 | Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on user's selection. | Public |
+| 1.3 | System shall allow people to login with either e-mail or username and their passwords.| Community Builder, Standart User|
+| 1.4 | System shall allow users to reset their password with registed e-mail in case of forgetting| Community Builder, Standart User|
+| 1.5 | Users shall be able to fill their profile with their hobbies, job, university, twitter or facebok account and profil picture | Community Builder, Standart User |
+| 1.6 | Authenticated user shall be able to sign out of the system.| Community Builder, Standart User |
 
   

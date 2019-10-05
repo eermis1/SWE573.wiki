@@ -30,3 +30,10 @@ TBD
 4. Community Builders and Standard Users shall be able to post any community.
 5. Community Builders and Standard Users shall be able to comment any post.
 6. System shall allow Community Builders and Standard Users to add URL, picture, video, sound record,MS Office, text, date, location on their comments or posts.
+
+### 4. Search & My Touches
+1. System shall allow registered users to search posts, comments or communities by keyword, username, date
+2. Users shall be able to see their comments, posts or communities on their CommunityC profile.
+
+
+

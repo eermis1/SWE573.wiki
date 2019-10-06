@@ -1,22 +1,20 @@
 # SWE 573 / Project Requirements Document
 ## About CommunityC Project
 ***
-The aim of the project is to build a web platform that allows to people to share their experiences, wishes, hobbies or campaigns and its related documents such as videos, musics or photos.
+The aim of the project is to build a web platform that allows to people to share their experiences, wishes and requests, hobbies or campaigns and its related documents such as videos, musics or photos.
 
 ## User Types of CommunityC
-***
-TBD
+There are three types of user groups have been planned to maintain web platform
 
 ## Functional Requirements
 ***
 ### 1. Sign In & Login Process
 1. Unregistered users shall be able to sign up with their name, surname, e-mail address, username, telephone number, age and their gender.
 2. System shall be able to reject username & e-mail that are already in the system in order to prevent duplicate users
-3. Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on unregistered user's selection. 
-4. System shall allow registered users to login with either e-mail or username and their passwords.
+3. Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on registering user's selection. 
+4. System shall allow registered users to login with either e-mail and password or username and password.
 5. System shall allow registered users to reset their password with registered e-mail in case of forgetting.
-6. Registered Users shall be able to fill their profile with their hobbies, job, university, twitter or facebook account and profile picture.
-7. Authenticated user shall be able to sign out of the system
+6. Authenticated user shall be able to sign out of the system
 
 ### 2. Displaying Most Popular Posts, Communities & Users
 1. Users should be able to see Top5 post on the homepage.
@@ -24,16 +22,21 @@ TBD
 3. Users should be able to see Top5 users on the homepage.
 
 ### 3. Community, Post and Comment Structure 
-1. Community Builder shall be able to create new communities with any form. 
+1. Community Builders shall be able to create new communities with any form. 
 2. Community Builders shall be able to edit the form of any existing community.
 3. System shall allow Community Builders to add URL, picture, video, sound record,MS Office, text, date, location areas/labels while creating a new community or editing an existing one.
-4. Community Builders and Standard Users shall be able to post any community.
+4. System shall allow all registered users to post to any community only under community specifications.
 5. Community Builders and Standard Users shall be able to comment any post.
-6. System shall allow Community Builders and Standard Users to add URL, picture, video, sound record,MS Office, text, date, location on their comments or posts.
+6. System shall allow all registered users to edit their own comment, post or community.
 
-### 4. Search & My Touches
+### 4. User Profile (CommunityC Profile)
+1. Registered Users shall be able to fill their profile with their hobbies, job, university, twitter or facebook account link.
+2. Registered Users shall be able to add a profile picture or edit the existing one.
+3. Users shall be able to see their comments, posts or communities on their CommunityC profile.
+
+### 5. Search Structure
 1. System shall allow registered users to search posts, comments or communities by keyword, username, date
-2. Users shall be able to see their comments, posts or communities on their CommunityC profile.
+2. System shall allow registered users to see their last 3 search.
 
 
 

@@ -3,8 +3,13 @@
 ***
 The aim of the project is to build a web platform that allows to people to share their experiences, wishes and requests, hobbies or campaigns and its related documents such as videos, musics or photos.
 
+Other details will be added based on the upcoming lectures.
+
 ## User Types of CommunityC
 There are three types of user groups have been planned to maintain web platform
+1. Community Builders: 
+2. Standard Users:
+3. Public: 
 
 ## Functional Requirements
 ***

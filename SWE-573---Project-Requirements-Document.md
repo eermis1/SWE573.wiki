@@ -6,10 +6,14 @@ The aim of the project is to build a web platform that allows to people to share
 Other details will be added based on the upcoming lectures.
 
 ## User Types of CommunityC
-There are three types of user groups have been planned to maintain web platform
-1. Community Builders: 
-2. Standard Users:
-3. Public: 
+There are three types of user groups have been planned to maintain web platform. 
+Key highlights of the user groups are;
+
+1. Community Builders: The users who are able to create communities and are able to edit the existing ones.
+2. Standard Users: The users who are only able to contribute existing communities under community conditions.
+3. Public: The users that are only able to see the comments, posts and communities.
+
+Please note that Community Builders and Standard Users are able to post & comment to any community.
 
 ## Functional Requirements
 ***

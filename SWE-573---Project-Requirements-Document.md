@@ -39,7 +39,8 @@ Please note that Community Builders and Standard Users are able to post & commen
 #### 1. Mockup 1 / Homepage
 
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
-
+#### 2. Mockup 2 / Login Page
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
 
 
 ### 3.3. Community, Post and Comment Structure 

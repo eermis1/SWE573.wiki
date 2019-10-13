@@ -18,9 +18,9 @@ Please note that Community Builders and Standard Users are able to post & commen
 ## 3. Functional Requirements
 ***
 ### 3.1. Sign In & Login Process
-1. Unregistered users shall be able to sign up with their name, surname, e-mail address, username, telephone number, age and their gender.
+1. Unregistered users shall be able to sign up with their name, surname, e-mail address, username, age and their gender.
 2. System shall be able to reject username & e-mail that are already in the system in order to prevent duplicate users
-3. Authentication shall be processed by e-mail / verification code or telephone number / verification code process depending on registering user's selection. 
+3. E-mail validation shall be processed by an confirmation mail which has been sen to user's e-mail. 
 4. System shall allow registered users to login with either e-mail and password or username and password.
 5. System shall allow registered users to reset their password with registered e-mail in case of forgetting.
 6. Authenticated user shall be able to sign out of the system
@@ -41,7 +41,8 @@ Please note that Community Builders and Standard Users are able to post & commen
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
 #### 2. Mockup 2 / Login Page
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
-
+#### 3. Mockup 3 / Sign In Page
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
 
 ### 3.3. Community, Post and Comment Structure 
 1. Community Builders shall be able to create new communities with any form. 

@@ -42,8 +42,15 @@ Please note that Community Builders and Standard Users are able to post & commen
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D0889d6d77bfbab873b27bcc98be94d50/image/D0889d6d77bfbab873b27bcc98be94d50.png)
 #### 3. Sign Up Page
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D7648e43db251ea0a625d8e5f09e314f9/image/D7648e43db251ea0a625d8e5f09e314f9.png)
-### 3.3. Community, Post and Comment Structure 
-1. Community Builders shall be able to create new communities with any form. 
+
+### 3.3. Context Management
+1. Community Builders shall be able to create new communities.
+2. Community Builders have to determine community name, community description and community semantic tag ,which is connected to wikidata.
+3. A primitive post type, which contains post title, post description and post semantic tag, has to be defined for communities as a default.
+4. Community Builders shall be able to add new labels such as geolocation, URL, image to primitive post type while creating a new post.
+5. Community Builders shall be able to edit 
+4. Community Builders shall be able to create new post types under communities.
+3. 
 2. Community Builders shall be able to edit the form of any existing community.
 3. System shall allow Community Builders to add URL, picture, video, sound record,MS Office, text, date, location areas/labels while creating a new community or editing an existing one.
 4. System shall allow all registered users to post to any community only under community specifications.
@@ -54,5 +61,3 @@ Please note that Community Builders and Standard Users are able to post & commen
 1. Registered Users shall be able to fill their profile with their hobbies, job, university, twitter or facebook account link.
 2. Registered Users shall be able to add a profile picture or edit the existing one.
 3. Users shall be able to see their comments, posts or communities on their CommunityC profile.
-
-### 3.5. Search Structure

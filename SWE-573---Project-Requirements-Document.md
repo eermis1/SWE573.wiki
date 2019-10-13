@@ -25,10 +25,22 @@ Please note that Community Builders and Standard Users are able to post & commen
 5. System shall allow registered users to reset their password with registered e-mail in case of forgetting.
 6. Authenticated user shall be able to sign out of the system
 
-### 3.2. Displaying Most Popular Posts, Communities & Users
-1. Users should be able to see Top5 post on the homepage.
-2. Users should be able to see Top5 communities on the homepage.
-3. Users should be able to see Top5 users on the homepage.
+### 3.2. Homepage
+#### 3.2.1. Displaying Most Popular Communities Names & Users
+1. All Users should be able to see Top5 community names on the homepage.
+2. All Users should be able to see Top5 community builder usernames on the homepage
+3. All Users should be able to see Top5 active usernames on the homepage.
+#### 3.2.2. Top Posts
+1. All users shall be able to see top posts on the homepage. Top posts shall be defined depending their number of view and number of comment.
+#### 3.2.3. Search Bar Functionalities
+1. System shall allow all users to search posts, comments or communities by keyword, username, date
+
+### Homepage & Sign In, Login Process Mockups
+#### 1. Mockup 1 / Homepage
+
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
+
+
 
 ### 3.3. Community, Post and Comment Structure 
 1. Community Builders shall be able to create new communities with any form. 
@@ -44,10 +56,3 @@ Please note that Community Builders and Standard Users are able to post & commen
 3. Users shall be able to see their comments, posts or communities on their CommunityC profile.
 
 ### 3.5. Search Structure
-1. System shall allow registered users to search posts, comments or communities by keyword, username, date
-2. System shall allow registered users to see their last 3 search.
-
-![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
-
-
-

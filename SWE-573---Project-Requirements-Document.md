@@ -36,14 +36,12 @@ Please note that Community Builders and Standard Users are able to post & commen
 1. System shall allow all users to search posts, comments or communities by keyword, username, date
 
 ### Homepage & Sign In, Login Process Mockups
-#### 1. Mockup 1 / Homepage
-
+#### 1. Homepage 
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
-#### 2. Mockup 2 / Login Page
-![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
-#### 3. Mockup 3 / Sign In Page
-![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
-
+#### 2. Login Page
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D0889d6d77bfbab873b27bcc98be94d50/image/D0889d6d77bfbab873b27bcc98be94d50.png)
+#### 3. Sign Up Page
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D7648e43db251ea0a625d8e5f09e314f9/image/D7648e43db251ea0a625d8e5f09e314f9.png)
 ### 3.3. Community, Post and Comment Structure 
 1. Community Builders shall be able to create new communities with any form. 
 2. Community Builders shall be able to edit the form of any existing community.

@@ -37,7 +37,7 @@ Please note that Community Builders and Standard Users are able to post & commen
 
 ### Homepage & Sign In, Login Process Mockups
 #### 1. Homepage 
-![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/dacfc2fa694346c1adb7c32cd1cba4ce/image/dacfc2fa694346c1adb7c32cd1cba4ce.png)
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D61ea2a0a8b0f227b2aa6aadafce65274/image/D61ea2a0a8b0f227b2aa6aadafce65274.png)
 #### 2. Login Page
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D0889d6d77bfbab873b27bcc98be94d50/image/D0889d6d77bfbab873b27bcc98be94d50.png)
 #### 3. Sign Up Page

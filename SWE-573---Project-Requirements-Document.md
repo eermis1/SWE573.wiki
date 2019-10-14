@@ -46,7 +46,8 @@ Please note that Community Builders and Standard Users are able to post & commen
 ### 3.3. Context Management
 1. Community Builders shall be able to create new communities.
 2. Community Builders have to determine community name, community description and community semantic tag ,which is connected to wikidata.
-3. A primitive post type, which contains post title, post description and post semantic tag, has to be defined for communities as a default.
+3. A primitive post type has to be defined for communities as a default. Primitive post type shall include post title, post description and post semantic tag.
+4. In addition to primitive post type, community builders shall be able create new post types including new labels such as URL, pictures, photos, text, e-mail, geolocation etc.
 4. Community Builders shall be able to add new labels such as geolocation, URL, image to primitive post type while creating a new post.
 5. Community Builders shall be able to edit 
 4. Community Builders shall be able to create new post types under communities.

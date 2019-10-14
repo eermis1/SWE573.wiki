@@ -44,11 +44,13 @@ Please note that Community Builders and Standard Users are able to post & commen
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D7648e43db251ea0a625d8e5f09e314f9/image/D7648e43db251ea0a625d8e5f09e314f9.png)
 
 ### 3.3. Context Management
-1. Community Builders shall be able to create new communities.
-2. Community Builders have to determine community name, community description and community semantic tag ,which is connected to wikidata.
-3. A primitive post type has to be defined for communities as a default. Primitive post type shall include post title, post description and post semantic tag.
-4. In addition to primitive post type, community builders shall be able create new post types including new labels such as URL, pictures, photos, text, e-mail, geolocation etc.
-4. Community Builders shall be able to add new labels such as geolocation, URL, image to primitive post type while creating a new post.
+1. Community builders shall be able to create new communities.
+2. Community builders shall determine community name, community description and community semantic tag ,which is connected to wikidata.
+3. A primitive post structure shall be defined for communities as a default. In other words, it shall be automatically assigned to communities unless post structure is defined by community builders. Primitive post structure shall include post title, post description and post semantic tag. 
+4. Community builders shall be able create new post structures in addition to primitive post structure. Community builders shall be able to add new labels that can store URL, pictures, photos, text, e-mail, geolocation etc.
+
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/10524a38a77a4f088382d63284603e0f/image/10524a38a77a4f088382d63284603e0f.png)
+5. Community builders 
 5. Community Builders shall be able to edit 
 4. Community Builders shall be able to create new post types under communities.
 2. Community Builders shall be able to edit the form of any existing community.

@@ -45,21 +45,23 @@ Please note that Community Builders and Standard Users are able to post & commen
 
 ### 3.3. Context Management
 1. Community builders shall be able to create new communities.
-2. Community builders shall determine community name, community description and community semantic tag ,which is connected to wikidata.
+2. Community builders shall determine community name, community description and community semantic tag ,which is connected to Wikidata.
 3. A primitive post structure shall be defined for communities as a default. In other words, it shall be automatically assigned to communities unless post structure is defined by community builders. Primitive post structure shall include post title, post description and post semantic tag. 
 4. Community builders shall be able create new post structures in addition to primitive post structure. Community builders shall be able to add new labels that can store URL, pictures, photos, text, e-mail, geolocation etc.
 
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/10524a38a77a4f088382d63284603e0f/image/10524a38a77a4f088382d63284603e0f.png)
-5. Community builders 
-5. Community Builders shall be able to edit 
-4. Community Builders shall be able to create new post types under communities.
-2. Community Builders shall be able to edit the form of any existing community.
-3. System shall allow Community Builders to add URL, picture, video, sound record,MS Office, text, date, location areas/labels while creating a new community or editing an existing one.
-4. System shall allow all registered users to post to any community only under community specifications.
-5. Community Builders and Standard Users shall be able to comment any post.
-6. System shall allow all registered users to edit their own comment, post or community.
+
+5. Community builders shall be able to decide whether a label required or not.
+6. Community Builders shall be able to edit existing post structures of all communities.
+7. Community Builders shall be able to create new post structures under any community.
+8. Semantic Tag label shall be connected to Wikidata. Community builders or standard users shall be able to fill the label freely and Wikidata suggestions shall be shown to community builders or standard users for selection. Users shall be able to continue with their own label or suggested tag to crate a post.
+
+9. System shall allow all registered users to post to any community only under community specifications.
+10. System shall allow all registered to comment any post.
+11. System shall allow all registered users to edit their own comment, post or community.
 
 ### 3.4. User Profile (CommunityC Profile)
 1. Registered Users shall be able to fill their profile with their hobbies, job, university, twitter or facebook account link.
 2. Registered Users shall be able to add a profile picture or edit the existing one.
 3. Users shall be able to see their comments, posts or communities on their CommunityC profile.
+

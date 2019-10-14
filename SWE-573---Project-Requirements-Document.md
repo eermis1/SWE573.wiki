@@ -51,7 +51,6 @@ Please note that Community Builders and Standard Users are able to post & commen
 4. Community Builders shall be able to add new labels such as geolocation, URL, image to primitive post type while creating a new post.
 5. Community Builders shall be able to edit 
 4. Community Builders shall be able to create new post types under communities.
-3. 
 2. Community Builders shall be able to edit the form of any existing community.
 3. System shall allow Community Builders to add URL, picture, video, sound record,MS Office, text, date, location areas/labels while creating a new community or editing an existing one.
 4. System shall allow all registered users to post to any community only under community specifications.

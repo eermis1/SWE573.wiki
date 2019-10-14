@@ -68,3 +68,10 @@ Please note that Community Builders and Standard Users are able to post & commen
 2. Registered Users shall be able to add a profile picture or edit the existing one.
 3. Users shall be able to see their comments, posts or communities on their CommunityC profile.
 
+4. Non - Functional Requirements
+1. System shall comply with KVK
+2. System shall prevent "kötü içerik" in 3 seconds
+3. System shall store the user information safely to prevent attacks.
+4. 10 MB 5 sn 'de yüklenmeli post yaratılırken
+5. System shall be portable.
+

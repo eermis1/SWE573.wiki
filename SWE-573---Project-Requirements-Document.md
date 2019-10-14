@@ -19,19 +19,37 @@ Please note that Community Builders and Standard Users are able to post & commen
 ***
 ### 3.1. Sign In & Login Process
 1. Unregistered users shall be able to sign up with their name, surname, e-mail address, username, age and their gender.
-2. System shall be able to reject username & e-mail that are already in the system in order to prevent duplicate users
-3. E-mail validation shall be processed by an confirmation mail which has been sen to user's e-mail. 
+2. System shall be able to reject username & e-mail that are already in use in order to prevent duplicate users
+3. E-mail validation shall be processed by a confirmation mail which has been sen to user's e-mail address. 
 4. System shall allow registered users to login with either e-mail and password or username and password.
 5. System shall allow registered users to reset their password with registered e-mail in case of forgetting.
-6. Authenticated user shall be able to sign out of the system
+6. Authenticated users shall be able to sign out of the system
 
-### 3.2. Homepage
-#### 3.2.1. Displaying Most Populars
+### 3.2. Content Management
+1. Community builders shall be able to create new communities.
+2. Community builders shall determine community name, community description and community semantic tag ,which is connected to Wikidata.
+3. A primitive post structure shall be defined for communities as a default. In other words, it shall be automatically assigned to communities unless post structure is defined by community builders. Primitive post structure shall include post title, post description and post semantic tag. 
+4. Community builders shall be able create new post structures in addition to primitive one. Furthermore, community builders shall be able to add new labels that can store URL, pictures, photos, text, e-mail, geolocation PDF, MSOffice documents.
+
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/10524a38a77a4f088382d63284603e0f/image/10524a38a77a4f088382d63284603e0f.png)
+
+5. Community builders shall be able to decide whether a label required or not.
+6. Community Builders shall be able to edit existing post structures of all communities.
+7. Community Builders shall be able to create new post structures under any community.
+8. Semantic Tag label shall be connected to Wikidata. Community builders or standard users shall be able to fill the label freely and Wikidata suggestions shall be shown to community builders or standard users for selection. Users shall be able to continue with their own label or suggested tag to crate a post.
+9. All registered users shall be able to subscribe any community.
+10. Standard users shall be able to post to communities if they subscribed.
+11. Standard users shall be able to post to communities under community conditions (post structure)
+11. System shall allow all registered to comment any post.
+12. System shall allow all registered users to edit their own comment, post or community.
+
+### 3.3. Homepage
+#### 3.3.1. Displaying Most Populars
 1. All registered users & public should be able to see Top5 community names on the homepage.
 2. All registered users & public should be able to see Top5 community builder usernames on the homepage
 3. All registered users & public should be able to see Top5 active usernames on the homepage.
 4. All registered users should be able to see last 5 community ,that they have been recently subscribed, on the homepage.
-#### 3.2.2. Top Posts
+#### 3.3.2. Top Posts
 1. All users shall be able to see top posts on the homepage. Top posts shall be defined depending their number of view and number of comment.
 #### 3.2.3. Search Bar Functionalities
 1. System shall allow all users to search posts, comments or communities by keyword, username, date
@@ -44,22 +62,6 @@ Please note that Community Builders and Standard Users are able to post & commen
 #### 3. Sign Up Page
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D7648e43db251ea0a625d8e5f09e314f9/image/D7648e43db251ea0a625d8e5f09e314f9.png)
 
-### 3.3. Context Management
-1. Community builders shall be able to create new communities.
-2. Community builders shall determine community name, community description and community semantic tag ,which is connected to Wikidata.
-3. A primitive post structure shall be defined for communities as a default. In other words, it shall be automatically assigned to communities unless post structure is defined by community builders. Primitive post structure shall include post title, post description and post semantic tag. 
-4. Community builders shall be able create new post structures in addition to primitive post structure. Community builders shall be able to add new labels that can store URL, pictures, photos, text, e-mail, geolocation etc.
-
-![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/10524a38a77a4f088382d63284603e0f/image/10524a38a77a4f088382d63284603e0f.png)
-
-5. Community builders shall be able to decide whether a label required or not.
-6. Community Builders shall be able to edit existing post structures of all communities.
-7. Community Builders shall be able to create new post structures under any community.
-8. Semantic Tag label shall be connected to Wikidata. Community builders or standard users shall be able to fill the label freely and Wikidata suggestions shall be shown to community builders or standard users for selection. Users shall be able to continue with their own label or suggested tag to crate a post.
-
-9. Standard users shall be able post to any community only under community specifications
-10. System shall allow all registered to comment any post.
-11. System shall allow all registered users to edit their own comment, post or community.
 
 ### 3.4. User Profile (CommunityC Profile)
 1. Registered Users shall be able to fill their profile with their hobbies, job, university, twitter or facebook account link.

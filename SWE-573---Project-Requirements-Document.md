@@ -26,17 +26,18 @@ Please note that Community Builders and Standard Users are able to post & commen
 6. Authenticated user shall be able to sign out of the system
 
 ### 3.2. Homepage
-#### 3.2.1. Displaying Most Popular Communities Names & Users
-1. All Users should be able to see Top5 community names on the homepage.
-2. All Users should be able to see Top5 community builder usernames on the homepage
-3. All Users should be able to see Top5 active usernames on the homepage.
+#### 3.2.1. Displaying Most Populars
+1. All registered users & public should be able to see Top5 community names on the homepage.
+2. All registered users & public should be able to see Top5 community builder usernames on the homepage
+3. All registered users & public should be able to see Top5 active usernames on the homepage.
+4. All registered users should be able to see last 5 community ,that they have been recently subscribed, on the homepage.
 #### 3.2.2. Top Posts
 1. All users shall be able to see top posts on the homepage. Top posts shall be defined depending their number of view and number of comment.
 #### 3.2.3. Search Bar Functionalities
 1. System shall allow all users to search posts, comments or communities by keyword, username, date
 
 ### Homepage & Sign In, Login Process Mockups
-#### 1. Homepage 
+#### 1. Homepage
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D61ea2a0a8b0f227b2aa6aadafce65274/image/D61ea2a0a8b0f227b2aa6aadafce65274.png)
 #### 2. Login Page
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D0889d6d77bfbab873b27bcc98be94d50/image/D0889d6d77bfbab873b27bcc98be94d50.png)
@@ -56,7 +57,7 @@ Please note that Community Builders and Standard Users are able to post & commen
 7. Community Builders shall be able to create new post structures under any community.
 8. Semantic Tag label shall be connected to Wikidata. Community builders or standard users shall be able to fill the label freely and Wikidata suggestions shall be shown to community builders or standard users for selection. Users shall be able to continue with their own label or suggested tag to crate a post.
 
-9. System shall allow all registered users to post to any community only under community specifications.
+9. Standard users shall be able post to any community only under community specifications
 10. System shall allow all registered to comment any post.
 11. System shall allow all registered users to edit their own comment, post or community.
 

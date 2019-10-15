@@ -8,6 +8,7 @@ Other details will be added based on the upcoming lectures.
 ## 2. User Types of CommunityC
 There are three types of user groups have been planned to maintain web platform. 
 Key highlights of the user groups are;
+## tek bir kullanıcı tipi var isteyen community açar isteyen varolan community'ye post atar. Aşağıdaki mantıkları düzelt
 
 1. Community Builders: The users who are able to create communities and are able to edit the existing ones.
 2. Standard Users: The users who are only able to contribute existing communities under community conditions.

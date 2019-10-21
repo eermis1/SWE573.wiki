@@ -21,7 +21,8 @@ The aim of the project is to build a web platform that allows to people to share
 4. Community builders shall be able define new post structure by adding new labels to primitive post structure.
 5. Post labels shall store URL, image, video, audio, text, date/time, geolocation, PDF documents if required
 6. Community builders shall be able to decide whether a label required or not if required.
-7. Community properties and post structure shall be able to edited by only community builders
+7. Community name, description and semantic tag shall be edited by only community builder.
+8. Any registered user shall be 
 
 
 

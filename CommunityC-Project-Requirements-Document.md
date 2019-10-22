@@ -34,6 +34,8 @@ TBD
 2. A post can be deleted by only its builder.
 #### 2.2.3. Semantic Tag
 1. Semantic tag shall be connected to Wikidata. All registered users shall be able to fill the semantic tag label freely and related Wikidata recommendations shall be shown to users. Users should be able to select either Wikidata suggestion or continue with typed one. 
+#### 2.2.4 Subscribing a Community
+TBD
 
 ### 2.3. Homepage
 #### 2.3.1. Top Communities

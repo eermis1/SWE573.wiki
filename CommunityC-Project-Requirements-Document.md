@@ -38,7 +38,7 @@ TBD
 ### 2.3. Homepage
 #### 2.3.1. Top Communities
 1. All users shall be able to see top communities on the homepage. Top communities shall be defined depending their number of post.
-#### 2.3.2. Search Bar Functionalities
+#### 2.3.2. Search Bar
 1. System shall allow all users to search communities or posts by keyword, username or date
 2. System shall allow all users to search communities or posts semantically if registered user has selected Wikidata recommendation.
 

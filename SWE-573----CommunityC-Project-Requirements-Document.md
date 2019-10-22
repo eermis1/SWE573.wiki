@@ -6,7 +6,7 @@ The aim of the project is to build a web platform that allows to people to share
 
 ## 2. Functional Requirements
 ***
-### 2.1. Sign In & Login Process
+### 2.1. Sign In & Login / Logout Process
 1. Unregistered users shall be able to sign up with their name, surname, e-mail address, username, age and gender.
 2. System shall be able to reject username & e-mail that are already in use in order to prevent duplicate users
 3. System shall allow registered users to login with either e-mail and password or username and password.
@@ -14,25 +14,25 @@ The aim of the project is to build a web platform that allows to people to share
 5. Authenticated users shall be able to sign out of the system
 
 ### 3.2. Content Management
-#### 3.2.1 Building & Editing a Community
+#### 3.2.1 Content Creation
 1. All registered users shall be able to build new communities.
-2. Community builders shall determine the community name, community description and community semantic tag when they created a new community.
-3. A primitive post structure shall be defined for communities by default unless post structure has defined by community builders. Primitive post structure shall include post title, post description and post semantic tag. 
+2. Community builders shall determine the **community name**, **community description** and **community semantic tag** when they created a new community.
+3. A primitive post structure shall be defined for communities by default unless post structure has defined by community builders. Primitive post structure shall include **post title**, **post description** and **post semantic tag**. 
 4. Community builders shall be able define new post structure by adding new labels to primitive post structure.
-5. Post labels shall store URL, image, video, audio, text, date/time, geolocation, PDF documents if required
-6. Community builders shall be able to decide whether a label required or not if required.
-7. Community name, description and semantic tag shall be edited by only community builder.
-8. Any registered user shall be 
-
-
-
-6. Semantic tag shall be connected with Wikidata.
-8. Semantic Tag label shall be connected to Wikidata. Community builders or standard users shall be able to fill the label freely and Wikidata suggestions shall be shown to community builders or standard users for selection. Users shall be able to continue with their own label or suggested tag to crate a post.
-9. All registered users shall be able to subscribe any community.
-10. Standard users shall be able to post to communities if they subscribed.
-11. Standard users shall be able to post to communities under community conditions (post structure)
-11. System shall allow all registered to comment any post.
-12. System shall allow all registered users to edit their own comment, post or community.
+5. Primitive post structure shall not be deleted.
+5. Post labels shall store **URL, image, video, audio, text, number, date/time, geolocation, PDF, hyperlink** if required
+6. Community builders shall be able to decide whether **a label required or not** if required.
+8. Any registered user shall be able to create new post structure for any community.
+9. Any registered user shall be able to post to any community under community post structure
+#### 3.2.2 Content Edit
+1. Community name, description and semantic tag **shall be edited by only its community builder**.
+2. A post structure shall be edited by only its builder.
+3. A post content shall be edited by only its builder.
+#### 3.2.3 Content Deletion
+1. A community can be deleted by only its builder.
+2. A post can be deleted by only its builder.
+#### 3.2.4 Semantic Tag
+1. Semantic tag shall be connected to Wikidata. All registered users shall be able to fill the semantic tag label freely and related Wikidata results shall be shown to users. Users should be able to select either Wikidata suggestion or continue with typed one. Either way, related results shall be kept in the database. 
 
 ### 3.3. Homepage
 #### 3.3.1. Displaying Most Populars
@@ -44,6 +44,7 @@ The aim of the project is to build a web platform that allows to people to share
 1. All users shall be able to see top posts on the homepage. Top posts shall be defined depending their number of view and number of comment.
 #### 3.2.3. Search Bar Functionalities
 1. System shall allow all users to search posts, comments or communities by keyword, username, date
+2. System shall allow all users to semantic search
 
 ### Homepage & Sign In, Login Process Mockups
 #### 1. Homepage

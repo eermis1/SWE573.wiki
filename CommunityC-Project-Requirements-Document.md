@@ -26,7 +26,7 @@ TBD
 8. Any registered user shall be able to create new post structure for any community.
 9. Any registered user shall be able to post to any community under community post structure
 #### 2.2.2. Content Edit
-1. Community name, description and semantic tag **shall be edited by only its community builder**.
+1. Community name, description and semantic tag **shall be edited by only its builder**.
 2. A post structure shall be edited by only its builder.
 3. A post content shall be edited by only its builder.
 #### 3.2.3. Content Deletion

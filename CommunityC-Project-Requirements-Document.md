@@ -30,11 +30,11 @@ TBD
 1. Community name, description and semantic tag **shall be edited by only its builder**.
 2. A post structure shall be edited by only its builder.
 3. A post content shall be edited by only its builder.
-#### 3.2.3. Content Deletion
+#### 2.2.3. Content Deletion
 1. A community can be deleted by only its builder.
 2. A post structure shall be deleted by only its builder.
 3. A post can be deleted by only its builder.
-#### 2.2.3. Semantic Tag
+#### 2.2.4. Semantic Tag
 1. Semantic tag shall be connected to Wikidata. All registered users shall be able to fill the semantic tag label freely and related Wikidata recommendations shall be shown to users. Users should be able to select either Wikidata suggestion or continue with typed one. 
 
 ### 2.3. Homepage

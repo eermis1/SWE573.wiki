@@ -1,4 +1,4 @@
-# SWE 573 / Project Requirements Document
+# SWE 573 / Project Requirements Document - CommunityC 
 ***
 ## 1. About CommunityC Project
 ***
@@ -25,7 +25,7 @@ TBD
 6. Community builders shall be able to decide **whether a label required or not** if required.
 7. All registered users shall be able to subscribe a community.
 8. All registered users shall be able to create new post structures for the communities that he/she has subscribed 
-9. All registered users shall be able to post to the communities ,that he/she has subscribed, under community post structure
+9. All registered users shall be able to post to the communities under community post structure if he/she has subscribed
 #### 2.2.2. Content Edit
 1. Community name, description and semantic tag **shall be edited by only its builder**.
 2. A post structure shall be edited by only its builder.
@@ -39,8 +39,11 @@ TBD
 
 ### 2.3. Homepage
 #### 2.3.1. Top Communities
-1. All registered users shall be able to see top followed or non-followed communities the homepage.Top communities shall be defined depending their number of post.
-2. All registered users shall be able to see top 
+1. All registered users shall be able to see top following communities on the homepage.
+2. All registered users shall be able to see top non-following communities on the homepage.
+3. All non-registered users shall be able to see top communities on the homepage. 
+4. Top communities shall be defined based on their number of post.
+
 #### 2.3.2. Search Bar
 1. System shall allow all users to search communities or posts by keyword, username or date
 2. System shall allow all users to search communities or posts semantically if registered user has selected Wikidata recommendation.

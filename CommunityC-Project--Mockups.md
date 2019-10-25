@@ -10,3 +10,5 @@
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/10524a38a77a4f088382d63284603e0f/image/10524a38a77a4f088382d63284603e0f.png)
 ## 5.Communitiy
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/D89d62a69b91742bb2ae1b6578819b386/image/D89d62a69b91742bb2ae1b6578819b386.png)
+## 6.Community Posts
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/C11269a2aeb6892287d22863770828be7/projects/M58b7c49cd277268c92e37ff60107f2ca1571001587776/pages/D8a6e91a58e3286be2ab6e784456b2cad/image/D8a6e91a58e3286be2ab6e784456b2cad.png)

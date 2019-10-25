@@ -1,0 +1,8 @@
+# SWE 573 / CommunityC Project Requirement Mockups
+***
+## 1.Homepage; 
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D61ea2a0a8b0f227b2aa6aadafce65274/image/D61ea2a0a8b0f227b2aa6aadafce65274.png)
+## 2.Register;
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D7648e43db251ea0a625d8e5f09e314f9/image/D7648e43db251ea0a625d8e5f09e314f9.png)
+## 3.Login;
+![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D0889d6d77bfbab873b27bcc98be94d50/image/D0889d6d77bfbab873b27bcc98be94d50.png)

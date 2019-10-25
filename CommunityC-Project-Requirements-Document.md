@@ -2,8 +2,7 @@
 ***
 ## 1. About CommunityC Project
 ***
-The aim of the project is to build a web platform that allows to people to share their experiences, wishes and requests, hobbies or campaigns and its related documents such as videos, musics or photos. 
-TBD
+The aim of the project is to build a community web platform that allows to people to share their experiences, wishes and requests, hobbies or campaigns and its related documents such as videos, musics or photos. 
 
 ## 2. Functional Requirements
 ***
@@ -25,7 +24,7 @@ TBD
 6. Community builders shall be able to decide **whether a label required or not** if required.
 7. All registered users shall be able to subscribe a community.
 8. All registered users shall be able to create new post structures for the communities that he/she has subscribed 
-9. All registered users shall be able to post to the communities under community post structure if he/she has subscribed
+9. All registered users shall be able to post to the communities that he/she has subscribed
 #### 2.2.2. Content Edit
 1. Community name, description and semantic tag **shall be edited by only its builder**.
 2. A post structure shall be edited by only its builder.

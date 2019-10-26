@@ -17,10 +17,10 @@ The aim of the project is to build a community web platform that allows to peopl
 #### 2.2.1. Content Creation
 1. All registered users shall be able to build new communities.
 2. Community builders shall determine the **community name**, **community description** and **community semantic tag** when they created a new community.
-3. A primitive post structure shall be defined for communities by default unless post structure has been defined by community builders. Primitive post structure shall include **post title**, **post description** and **post semantic tag**. 
-4. Community builders shall be able define new post structure by adding new fields to primitive post structure.
+3. A primitive post structure shall be defined for communities by default unless post structure has been defined by community builders. Primitive post structure shall include the data fields of **post title**, **post description** and **post semantic tag**. 
+4. Community builders shall be able define new post structure by adding new data fields to primitive post structure.
 5. Primitive post structure shall not be deleted.
-5. Post fields shall store **URL, image, video, audio, text, number, date/time, geolocation, PDF, e-mail ** if required
+5. Post data fields shall be able to store **URL, image, video, audio, text, number, date/time, geolocation, PDF, e-mail ** if required
 6. Community builders shall be able to decide **whether a label required or not** if required.
 7. All registered users shall be able to subscribe a community.
 8. All registered users shall be able to create new post structures for the communities that he/she has subscribed 

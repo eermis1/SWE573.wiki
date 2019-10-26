@@ -1,4 +1,4 @@
-## # SWE 573 / CommunityC Project Requirement Mockups
+# SWE 573 / CommunityC Project Requirement Mockups
 ***
 ## 1.Homepage View;
 ![](https://s3.amazonaws.com/assets.mockflow.com/app/wireframepro/company/Ca9c157e4ecdfb5305821c7cd34b9fe78/projects/M5c15d1517f943d0ff3838838a75866771570976399801/pages/D61ea2a0a8b0f227b2aa6aadafce65274/image/D61ea2a0a8b0f227b2aa6aadafce65274.png)

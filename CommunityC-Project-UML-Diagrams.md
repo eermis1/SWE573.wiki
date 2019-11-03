@@ -2,5 +2,6 @@
 ***
 ## Use Case Diagrams
 ***
-1. Build New Community
-![](UMLDiagrams/Community_Build.png)
+### 1. Build New Community
+
+![](https://github.com/eermis1/SWE573/blob/master/UMLDiagrams/Community_Build.png)

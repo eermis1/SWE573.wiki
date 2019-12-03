@@ -16,3 +16,6 @@
 ## 2.Class Diagram
 ***
 ![](https://github.com/eermis1/SWE573/blob/master/UML_Final/class_diagram.JPG)
+
+## 3.Sequence Diagram
+![](https://github.com/eermis1/SWE573/blob/master/UML_Final/sequence_create_community.JPG)

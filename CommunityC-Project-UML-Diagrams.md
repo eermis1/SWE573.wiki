@@ -2,10 +2,13 @@
 ***
 ## 1. Use Case Diagrams
 ***
-### 1.1 CommunityC Overall Summary
+### 1.1. CommunityC Overall Summary
 
-![](https://github.com/eermis1/SWE573/blob/master/UMLDiagrams/Overall_Summary.png)
+![](https://github.com/eermis1/SWE573/blob/master/UML_Final/Overall.JPG)
 
 ### 1.2. Build New Community
 
-![](https://github.com/eermis1/SWE573/blob/master/UMLDiagrams/Community_Build.png)
+![](https://github.com/eermis1/SWE573/blob/master/UML_Final/Community_build.JPG)
+
+### 1.3. Add Post Type
+![](https://github.com/eermis1/SWE573/blob/master/UML_Final/Add_post_type.JPG)

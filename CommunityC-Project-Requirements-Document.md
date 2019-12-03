@@ -25,10 +25,14 @@ The aim of the project is to build a community web platform that allows to peopl
 * 2.2.8. All users shall be able to define whether a additional post label is required or not
 * 2.2.9. All users shall be able to add post to any post type under any community.
 * 2.2.10. Primitive/Default post type can not be deleted.
+#### Content Edit
+* 2.2.11. A community can be edited by only its builder.
+* 2.2.12. A post type shall be edited by only its builder.
+* 2.2.13. A post can be edited by only its builder.
 #### Content Delete
-* 2.2.11. A community can be deleted by only its builder.
-* 2.2.12. A post type shall be deleted by only its builder.
-* 2.2.13. A post can be deleted by only its builder.
+* 2.2.14. A community can be deleted by only its builder.
+* 2.2.15. A post type shall be deleted by only its builder.
+* 2.2.16. A post can be deleted by only its builder.
 #### Semantic Tag
 * 2.2.14. Semantic tag shall be connected to Wikidata. All users shall be able to fill the semantic tag label freely and then related Wikidata recommendations shall be shown to users. Users should be able to select either Wikidata suggestion or continue with typed one. 
 

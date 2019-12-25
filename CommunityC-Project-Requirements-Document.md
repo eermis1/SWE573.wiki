@@ -2,7 +2,12 @@
 ***
 ## 1. About CommunityC Project
 ***
-The aim of the project is to build a community web platform that allows to people to share their experiences, wishes and requests, hobbies or campaigns and its related documents such as videos, musics or photos. 
+![](https://github.com/eermis1/SWE573/blob/master/UML_Final/Community.JPG)
+
+The purpose of the project is about building a web community platform where people can share
+their ideas, experiences or hobbies or just visiting the others. From this point of view the project
+can be thought as Reddit or a developed version of Ekşi Sözlük. For the detailed view of its
+functional and non-functional requirements please see the following requirements session
 
 ## 2. Functional Requirements
 ***
